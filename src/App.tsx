@@ -1417,6 +1417,16 @@ export default function App() {
           <span className="footer-brand">Twilight</span>
           <span>Android APK Releases</span>
           <div className="footer-right">
+            {typeof document !== 'undefined' &&
+              !document.documentElement.hasAttribute('data-standalone') && (
+                <a
+                  href="/twilight.html"
+                  download="twilight.html"
+                  className="theme-btn"
+                >
+                  Download HTML
+                </a>
+              )}
             <button
               type="button"
               className="theme-btn"
